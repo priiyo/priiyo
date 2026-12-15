@@ -1,0 +1,24 @@
+{
+  "username": "priiyo",
+  "name": "Priyo",
+  "accent": "#d7ff3c",
+  "roles": ["Full Stack Developer", "Project Manager", "Market Analyst @ Mystrix IT"],
+  "chips": ["@priiyo", "Mystrix IT"],
+  "headlines": [
+    "I build full-stack products for Bangladesh.",
+    "Shipping: PropertyNeer, UddoyktaHub, bakul-memory.",
+    "Next.js, NestJS, PostgreSQL and a bit of Three.js."
+  ],
+  "about": "Full stack developer, project manager and market analyst at Mystrix IT. I build Next.js and NestJS products for Bangladesh: a bilingual property marketplace, an entrepreneurship platform, and a cinematic 3D memory in Three.js.",
+  "now": "building the UddoyktaHub API with NestJS and Drizzle.",
+  "links": [
+    {"kind": "github", "label": "GitHub", "handle": "@priiyo", "url": "https://github.com/priiyo"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "propertyneer-frontend", "description": "Bilingual Bangla/English property marketplace prototype with 30 role dashboards.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "uddoyktahub", "description": "Entrepreneurship platform for Bangladesh: Next.js web app and NestJS + PostgreSQL API.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "bakul-memory", "description": "A cinematic 3D memory under a Bakul tree, built with React Three Fiber.", "language": "TypeScript", "language_color": "#3178c6"}
+  ],
+  "tools": ["ts", "nextjs", "react", "tailwind", "nodejs", "nestjs", "postgres", "docker", "threejs", "py", "vercel", "git"]
+}
